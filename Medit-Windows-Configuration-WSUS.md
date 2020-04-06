@@ -12,8 +12,8 @@ If present, the WSUS configuration will prevent the installation of some Windows
 
 remove WSUS configuration
 
-Run the following PowerShell script in an administrator console:
+* Run the following PowerShell script in an administrator console:
 
 `Remove-ItemProperty -Path "HKLM:\SOFTWARE\Policies\Microsoft\Windows" -Name "WindowsUpdate"`
 
-Reboot the Medit PC.
+* Reboot the Medit PC.
